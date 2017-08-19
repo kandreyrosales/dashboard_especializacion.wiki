@@ -3,8 +3,8 @@ Para instalar descargar el código fuente.
 
 Pasos instalación:
 Instalar a través de pip las siguientes librerías:
-amqp==1.4.9
-anyjson==0.3.3
+- amqp==1.4.9
+- anyjson==0.3.3
 Babel==2.4.0
 backports-abc==0.4
 backports.ssl-match-hostname==3.5.0.1
